@@ -1,0 +1,59 @@
+{
+  "schema": "keiba-public-reveal-v1",
+  "race_id": "202636112909",
+  "date": "2026-11-29",
+  "versions": [
+    {
+      "version": 1,
+      "sha256": "00c92e26a05259d775fcb6c02925083fcf34554af73c493e1ed02f3c10e677dd",
+      "payload": {
+        "schema": "keiba-public-v1",
+        "race_id": "202636112909",
+        "date": "2026-11-29",
+        "venue": "水沢",
+        "race_number": 9,
+        "post_time": "16:25",
+        "model_version": "ensemble-4d5b0f646af8",
+        "marks": {
+          "honmei": 4,
+          "taikou": 2,
+          "tanana": 9,
+          "renka": [
+            1,
+            11
+          ],
+          "ana": [
+            10
+          ],
+          "upset": {
+            "taikou": 2,
+            "tanana": 9,
+            "renka": [
+              1,
+              6
+            ]
+          }
+        },
+        "verify": "ok",
+        "nonce": "5ef3f0e54f5267589a581b92838a113d"
+      }
+    }
+  ],
+  "result": {
+    "top3": [
+      {
+        "finish": 1,
+        "gate": 11
+      },
+      {
+        "finish": 2,
+        "gate": 3
+      },
+      {
+        "finish": 3,
+        "gate": 1
+      }
+    ]
+  },
+  "revealed_at": "2026-11-29T07:42:01.064Z"
+}
