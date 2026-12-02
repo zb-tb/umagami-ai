@@ -1,0 +1,91 @@
+{
+  "schema": "keiba-public-reveal-v1",
+  "race_id": "202650120206",
+  "date": "2026-12-02",
+  "versions": [
+    {
+      "version": 1,
+      "sha256": "5e2008c5eda28d0a7f4f07c2ba135ed958e389171dbfcf0417c20a7ed027fa8a",
+      "payload": {
+        "schema": "keiba-public-v1",
+        "race_id": "202650120206",
+        "date": "2026-12-02",
+        "venue": "園田",
+        "race_number": 6,
+        "post_time": "13:10",
+        "model_version": "ensemble-4d5b0f646af8",
+        "marks": {
+          "honmei": 3,
+          "taikou": 4,
+          "tanana": 11,
+          "renka": [
+            5,
+            7
+          ],
+          "ana": [],
+          "upset": {
+            "taikou": 4,
+            "tanana": 5,
+            "renka": [
+              10,
+              8
+            ]
+          }
+        },
+        "verify": "weight_pending",
+        "nonce": "59c9b07d9d13e01fcb3078dd1fabc548"
+      }
+    },
+    {
+      "version": 2,
+      "stage": "final",
+      "sha256": "da28b924a4409c2093cbd3215efddc2fd37c5a2e03d79a0cb415654008ba405d",
+      "payload": {
+        "schema": "keiba-public-v1",
+        "race_id": "202650120206",
+        "date": "2026-12-02",
+        "venue": "園田",
+        "race_number": 6,
+        "post_time": "13:10",
+        "model_version": "ensemble-4d5b0f646af8",
+        "marks": {
+          "honmei": 3,
+          "taikou": 4,
+          "tanana": 5,
+          "renka": [
+            8,
+            11
+          ],
+          "ana": [],
+          "upset": {
+            "taikou": 4,
+            "tanana": 5,
+            "renka": [
+              10,
+              9
+            ]
+          }
+        },
+        "verify": "ok",
+        "nonce": "3c14922a264714a2082a1cd5d2c56f12"
+      }
+    }
+  ],
+  "result": {
+    "top3": [
+      {
+        "finish": 1,
+        "gate": 11
+      },
+      {
+        "finish": 2,
+        "gate": 3
+      },
+      {
+        "finish": 3,
+        "gate": 4
+      }
+    ]
+  },
+  "revealed_at": "2026-12-02T04:24:00.597Z"
+}
