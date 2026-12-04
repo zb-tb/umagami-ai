@@ -1,0 +1,91 @@
+{
+  "schema": "keiba-public-reveal-v1",
+  "race_id": "202644120403",
+  "date": "2026-12-04",
+  "versions": [
+    {
+      "version": 1,
+      "sha256": "d7af48e79b2a5d6ec5f52ecb98da4429493a6909d657e12ed7d7d5474b600796",
+      "payload": {
+        "schema": "keiba-public-v1",
+        "race_id": "202644120403",
+        "date": "2026-12-04",
+        "venue": "大井",
+        "race_number": 3,
+        "post_time": "15:35",
+        "model_version": "ensemble-4d5b0f646af8",
+        "marks": {
+          "honmei": 5,
+          "taikou": 3,
+          "tanana": 4,
+          "renka": [
+            7,
+            2
+          ],
+          "ana": [],
+          "upset": {
+            "taikou": 3,
+            "tanana": 7,
+            "renka": [
+              1,
+              2
+            ]
+          }
+        },
+        "verify": "weight_pending",
+        "nonce": "0178b9ba2393ab2054bcfa742156339e"
+      }
+    },
+    {
+      "version": 2,
+      "stage": "final",
+      "sha256": "84c4d7851e8369664335e7169dcc4c4425cb1cc63705dad9a8db84c30a9f4150",
+      "payload": {
+        "schema": "keiba-public-v1",
+        "race_id": "202644120403",
+        "date": "2026-12-04",
+        "venue": "大井",
+        "race_number": 3,
+        "post_time": "15:35",
+        "model_version": "ensemble-4d5b0f646af8",
+        "marks": {
+          "honmei": 7,
+          "taikou": 6,
+          "tanana": 5,
+          "renka": [
+            3,
+            4
+          ],
+          "ana": [],
+          "upset": {
+            "taikou": 5,
+            "tanana": 3,
+            "renka": [
+              6,
+              2
+            ]
+          }
+        },
+        "verify": "ok",
+        "nonce": "85a18ca882c7b29d11fac68529f22ddf"
+      }
+    }
+  ],
+  "result": {
+    "top3": [
+      {
+        "finish": 1,
+        "gate": 6
+      },
+      {
+        "finish": 2,
+        "gate": 7
+      },
+      {
+        "finish": 3,
+        "gate": 5
+      }
+    ]
+  },
+  "revealed_at": "2026-12-04T06:47:00.522Z"
+}
