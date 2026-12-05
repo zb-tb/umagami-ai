@@ -1,0 +1,91 @@
+{
+  "schema": "keiba-public-reveal-v1",
+  "race_id": "202607040105",
+  "date": "2026-12-05",
+  "versions": [
+    {
+      "version": 1,
+      "sha256": "70be1ea69a1ec02309a233f24fe7655e5985ca4b6a1bea69a37d9217312352b1",
+      "payload": {
+        "schema": "keiba-public-v1",
+        "race_id": "202607040105",
+        "date": "2026-12-05",
+        "venue": "中京",
+        "race_number": 5,
+        "post_time": "12:00",
+        "model_version": "ensemble-4d5b0f646af8",
+        "marks": {
+          "honmei": 15,
+          "taikou": 1,
+          "tanana": 2,
+          "renka": [
+            8,
+            7
+          ],
+          "ana": [],
+          "upset": {
+            "taikou": 8,
+            "tanana": 17,
+            "renka": [
+              2,
+              7
+            ]
+          }
+        },
+        "verify": "weight_pending",
+        "nonce": "e496c278189b2c8fe27998a37ef7cfc3"
+      }
+    },
+    {
+      "version": 2,
+      "stage": "final",
+      "sha256": "f65b94339df6acefffe021bdb67f8ff33ce534b9b07164e5d2dc9e99a4af339b",
+      "payload": {
+        "schema": "keiba-public-v1",
+        "race_id": "202607040105",
+        "date": "2026-12-05",
+        "venue": "中京",
+        "race_number": 5,
+        "post_time": "12:00",
+        "model_version": "ensemble-4d5b0f646af8",
+        "marks": {
+          "honmei": 15,
+          "taikou": 1,
+          "tanana": 8,
+          "renka": [
+            2,
+            6
+          ],
+          "ana": [],
+          "upset": {
+            "taikou": 8,
+            "tanana": 3,
+            "renka": [
+              14,
+              10
+            ]
+          }
+        },
+        "verify": "ok",
+        "nonce": "8c7ad775096b2018d72cfc079d219dea"
+      }
+    }
+  ],
+  "result": {
+    "top3": [
+      {
+        "finish": 1,
+        "gate": 15
+      },
+      {
+        "finish": 2,
+        "gate": 7
+      },
+      {
+        "finish": 3,
+        "gate": 1
+      }
+    ]
+  },
+  "revealed_at": "2026-12-05T03:15:02.550Z"
+}
