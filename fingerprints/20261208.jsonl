@@ -84,3 +84,4 @@
 {"schema":"keiba-public-line-v1","race_id":"202646120811","version":1,"sha256":"006f6033106101eeacd98ee52a63820336916e04be8871185b2291472bfe0c85","recorded_at":"2026-12-08T10:10:06.438Z"}
 {"schema":"keiba-public-line-v1","race_id":"202643120810","version":2,"stage":"final","sha256":"3666de26a30f1b6d281ed56abebe6dc9d5ca17af76376c9b691a98f0ff1ba281","recorded_at":"2026-12-08T10:10:53.599Z"}
 {"schema":"keiba-public-line-v1","race_id":"202643120812","version":1,"sha256":"465a948fae4bbfe1f8f4453abc113d245cf67346117e0d1a90fb92b3b8401353","recorded_at":"2026-12-08T10:20:06.246Z"}
+{"schema":"keiba-public-line-v1","race_id":"202648120811","version":2,"stage":"final","sha256":"665480841ca3072e3a1c82ccb7d581358cc33ed63b00279470b33dc21a2b215a","recorded_at":"2026-12-08T10:35:46.073Z"}
