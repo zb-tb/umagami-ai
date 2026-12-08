@@ -1,0 +1,99 @@
+{
+  "schema": "keiba-public-reveal-v1",
+  "race_id": "202648120803",
+  "date": "2026-12-08",
+  "versions": [
+    {
+      "version": 1,
+      "sha256": "440017e0b2f7a9192303151e207f9c516d20b0a13067550569a71e8146b321d6",
+      "payload": {
+        "schema": "keiba-public-v1",
+        "race_id": "202648120803",
+        "date": "2026-12-08",
+        "venue": "名古屋",
+        "race_number": 3,
+        "post_time": "15:20",
+        "model_version": "ensemble-4d5b0f646af8",
+        "marks": {
+          "honmei": 8,
+          "taikou": 11,
+          "tanana": 6,
+          "renka": [
+            9,
+            1
+          ],
+          "ana": [
+            3,
+            7
+          ],
+          "upset": {
+            "taikou": 11,
+            "tanana": 1,
+            "renka": [
+              2,
+              4
+            ]
+          }
+        },
+        "verify": "weight_pending",
+        "nonce": "6ab13ff5201a2e243f5f4bfb82a6c200"
+      }
+    },
+    {
+      "version": 2,
+      "stage": "final",
+      "sha256": "58baeece9075933d102e82d9eac63c8ab1ac8f14c2f7c2a44d38c76b3d86b030",
+      "payload": {
+        "schema": "keiba-public-v1",
+        "race_id": "202648120803",
+        "date": "2026-12-08",
+        "venue": "名古屋",
+        "race_number": 3,
+        "post_time": "15:20",
+        "model_version": "ensemble-4d5b0f646af8",
+        "marks": {
+          "honmei": 8,
+          "taikou": 11,
+          "tanana": 6,
+          "renka": [
+            9,
+            1
+          ],
+          "ana": [
+            5,
+            7,
+            10,
+            3
+          ],
+          "upset": {
+            "taikou": 11,
+            "tanana": 1,
+            "renka": [
+              4,
+              2
+            ]
+          }
+        },
+        "verify": "ok",
+        "nonce": "fe1d560606c721f1f78d9b08bf4f4d1a"
+      }
+    }
+  ],
+  "result": {
+    "top3": [
+      {
+        "finish": 1,
+        "gate": 8
+      },
+      {
+        "finish": 2,
+        "gate": 4
+      },
+      {
+        "finish": 3,
+        "gate": 1
+      }
+    ]
+  },
+  "revealed_at": "2026-12-08T06:35:00.667Z"
+}
